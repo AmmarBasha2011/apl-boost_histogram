@@ -1,0 +1,20 @@
+{
+  "name": "boost_histogram",
+  "package": "boost-histogram",
+  "version": "1.0.0",
+  "title": "مكتبة boost_histogram — مكتبة boost_histogram للغة APL للغة APL",
+  "description": "مكتبة boost_histogram للغة APL. كلمات عربية للغة APL تلف حزمة boost_histogram.",
+  "entry": "boost_histogram_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boost-histogram"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boost_histogram"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boost_histogram"
+}
